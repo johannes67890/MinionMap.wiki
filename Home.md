@@ -1,1 +1,1 @@
-Welcome to the MapOfDenmark wiki!
+This following Wiki is a hub for everything related to the Map Of Denmark project. 
