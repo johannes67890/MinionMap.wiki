@@ -17,5 +17,7 @@ Otherwise, implementations have not been our highest priority, however, the pars
 _Meeting time: 12:00-14:00_\
 Under this meeting we concluded on using milestones within git forward on. By using milestones we can set some clear boundaries for what we have to achieve every week and by knowing that having the ability to coordinate or estimate when we will take up issue #x. 
 
+In this week we will finish up making the first revision of the GUI for the map, Regex- and XML-parser. 
+
 
 
