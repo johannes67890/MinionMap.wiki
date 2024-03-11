@@ -13,6 +13,10 @@ After the meeting, we mainly focused on the technical aspects of our work enviro
 
 Otherwise, implementations have not been our highest priority, however, the parse related features have been further developed, and some previous features were moved from intelliJ projects into various branches in our git.
 
+# Thursday 07-03-2024
+_Meeting time: 10:00-14:30_\
+Today we worked from home, at 10:00 we had a meeting were we discussed the schedule of the day. After that we split up into 3 groups and worked on these issues: Regex, GUI and XML Parsing. We called it at 14:30 ish.
+
 # Monday 11-03-2024
 _Meeting time: 12:00-14:00_\
 Under this meeting we concluded on using milestones within git forward on. By using milestones we can set some clear boundaries for what we have to achieve every week and by knowing that having the ability to coordinate or estimate when we will take up issue #x. 
