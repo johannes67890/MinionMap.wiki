@@ -24,7 +24,7 @@ Under this meeting we concluded on using milestones within git forward on. By us
 In this week we will finish up making the first revision of the GUI for the map, Regex- and XML-parser. 
 
 # Tuesday 12-03-2024
-*TODO* - write more stuff for this (meeting time, etc.)
+**TODO** - write more stuff for this (meeting time, etc.)
 _Meeting time: 10:00-??:??_\
 Due to disease, two of our members were unable to attend todays meeting. We had a meeting with our TA, where we talked about GANT diagrams, and spoke about some of the theory from a prior course we could make use of. We worked on implementing the Levenshtein distance algorithm to give us a sort of "autocorrection" in case the user made a spelling mistake when searching for an address. We implemented matching input with city and street names. We also refactored the parser. 
 
