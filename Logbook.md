@@ -23,5 +23,12 @@ Under this meeting we concluded on using milestones within git forward on. By us
 
 In this week we will finish up making the first revision of the GUI for the map, Regex- and XML-parser. 
 
+#TODO - write more stuff for this (meeting time, etc.)
+#Tuesday 12-03-2024
+_Meeting time: 10:00-??:??_\
+Due to disease, two of our members were unable to attend todays meeting. We had a meeting with our TA, where we talked about GANT diagrams, and spoke about some of the theory from a prior course we could make use of. We worked on implementing the Levenshtein distance algorithm to give us a sort of "autocorrection" in case the user made a spelling mistake when searching for an address. We implemented matching input with city and street names. We also refactored the parser. 
 
-
+#Thursday 14-03-2024
+_Meeting time: 12:00-??:??_\
+As we had a lecture, most of the group met up afterwards, although some members were prevented from being physically being at ITU. We split up in the same three groups as last Thursday, and worked some of the same things.
+We fixed bug so address parsing is possible. We also added types for OSM data.
