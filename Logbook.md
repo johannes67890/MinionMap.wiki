@@ -33,3 +33,7 @@ Due to disease, two of our members were unable to attend todays meeting. We had 
 _Meeting time: 12:00-??:??_\
 As we had a lecture, most of the group met up afterwards, although some members were prevented from being physically being at ITU. We split up in the same three groups as last Thursday, and worked some of the same things.
 We fixed bug so address parsing is possible. We also added types for OSM data.
+
+# Monday 18-03-2024
+_Meeting time: 12:00- ?? _\
+Our meeting began with us having an internal meeting about what we accomplished and to what extend we did it last week. Then we talked about whats next, which issues would make the most sense to solve at the moment and after that we delegated the work out between us.
