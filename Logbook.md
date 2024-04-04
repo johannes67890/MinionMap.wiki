@@ -40,12 +40,16 @@ Our meeting began with us having an internal meeting about what we accomplished 
 
 # Tuesday 19-03-2024
 _Meeting time: 10:00- 16:00 _\
+We started the day off with a meeting with our TA. We got some feedback on the project structure and guidance on what our different discussed ideas would benefit the project the most to prioritize. After that we had a clear goal in mind for the week. To display Bornholm. 
 
 # Thursday 21-03-2024
 _Meeting time: 10:00- 16:00 _\
+CANT REMEMBER
 
 # Tuesday 02/04-2024
 _Meeting time: 10:00- 16:00 _\
+The day started off with us having the first progress presentation. The other groups presentations solved some roadblocks or inspired us to do things different. Things that we began working on after this meeting was, GUI-rebuild, K-D Trees, Weighting of different elements which will be used to decide if the element should be displayed at a given zoom-level.
 
 # Thursday 04/04-2024
 _Meeting time: 10:00- 16:00 _\
+We worked from home, had a meeting at 10. ish. and then split up into our groups.
