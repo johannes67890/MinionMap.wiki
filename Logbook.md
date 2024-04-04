@@ -37,3 +37,15 @@ We fixed bug so address parsing is possible. We also added types for OSM data.
 # Monday 18-03-2024
 _Meeting time: 12:00- ?? _\
 Our meeting began with us having an internal meeting about what we accomplished and to what extend we did it last week. Then we talked about whats next, which issues would make the most sense to solve at the moment and after that we delegated the work out between us.
+
+# Tuesday 19-03-2024
+_Meeting time: 10:00- 16:00 _\
+
+# Thursday 21-03-2024
+_Meeting time: 10:00- 16:00 _\
+
+# Tuesday 02/04-2024
+_Meeting time: 10:00- 16:00 _\
+
+# Thursday 04/04-2024
+_Meeting time: 10:00- 16:00 _\
