@@ -52,4 +52,30 @@ The day started off with us having the first progress presentation. The other gr
 
 # Thursday 04/04-2024
 _Meeting time: 10:00- 16:00 _\
-We worked from home, had a meeting at 10. ish. and then split up into our groups.
+
+
+# Monday 08/04-2024
+_Meeting time: 12:00- 16:00 _\
+KD-tree group from home, agreed on what to prioritize this week. Kd-trees, relations, filestreaming, adress-searching.
+
+# Tuesday 09/04-2024
+_Meeting time: 10:00- 16:00 _\
+Missed meeting, sorry David. 
+
+
+# Thursday 11/04-2024
+_Meeting time: 10:00- 16:00 _\
+We worked from home, had a meeting at 10. ish. and then split up into our groups. 
+Kd-Trees, Relations, Map-painting, File-streamer.
+
+# Monday 15/04-2024
+_Meeting time: 12:00- 16:00 _\
+Grouped up and agreed on to do the following this week.
+- Implementation of custom collections library, that takes primitive datatypes directly. So no reference of object, instead just object.
+- Adress-searching and UI
+- Pathfinding-implementation 
+- Finishing up KD-trees. Closest node and comment/documentation 
+
+# Tuesday 16/04-2024
+_Meeting time: 10:00- 16:00 _\
+
