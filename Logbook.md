@@ -24,7 +24,7 @@ Under this meeting we concluded on using milestones within git forward on. By us
 In this week we will finish up making the first revision of the GUI for the map, Regex- and XML-parser. 
 
 # Tuesday 12-03-2024
-**TODO** - write more stuff for this (meeting time, etc.)
+Minor changes to the parser and refactoring.
 
 _Meeting time: 10:00-??:??_\
 Due to disease, two of our members were unable to attend todays meeting. We had a meeting with our TA, where we talked about GANT diagrams, and spoke about some of the theory from a prior course we could make use of. We worked on implementing the Levenshtein distance algorithm to give us a sort of "autocorrection" in case the user made a spelling mistake when searching for an address. We implemented matching input with city and street names. We also refactored the parser. 
@@ -44,7 +44,8 @@ We started the day off with a meeting with our TA. We got some feedback on the p
 
 # Thursday 21-03-2024
 _Meeting time: 10:00- 16:00 _\
-CANT REMEMBER
+Make the `XMLWriter` to initilize chunk files.\
+Other changes to how the map is displayed and more.
 
 # Tuesday 02/04-2024
 _Meeting time: 10:00- 16:00 _\
@@ -52,7 +53,7 @@ The day started off with us having the first progress presentation. The other gr
 
 # Thursday 04/04-2024
 _Meeting time: 10:00- 16:00 _\
-
+Switched to FXML for the UI. Added a few new types to parsed elements.
 
 # Monday 08/04-2024
 _Meeting time: 12:00- 16:00 _\
@@ -60,7 +61,7 @@ KD-tree group from home, agreed on what to prioritize this week. Kd-trees, relat
 
 # Tuesday 09/04-2024
 _Meeting time: 10:00- 16:00 _\
-Missed meeting, sorry David. 
+Missed meeting, with TA David. But stilled worked together on tuesday.
 
 
 # Thursday 11/04-2024
@@ -78,4 +79,38 @@ Grouped up and agreed on to do the following this week.
 
 # Tuesday 16/04-2024
 _Meeting time: 10:00- 16:00 _\
+Fix major bugs in the Mercator Projection code. The core problem was that we didn't negate the latitude in the parser, so originally we did it in the Mercator Projector. This was a mistake because it messed up calculations with everything else.\
+This also came with a small refactor of the `DrawMap` class.
+
+# Wednesday 17/04-2024
+_Meeting time: 10:00- XX:XX _\
+On Wednesday we experimented with making `TagWay`'s as a linked-list, that could benefit us in the long run.\
+This will mean hopefully better chunking capabilities and more. 
+# Wednesday 17/04-2024
+
+# Thursday 18/04-2024
+_Meeting time: 10:00- XX:XX _\
+Used most of the day to refactor code in Mecator Projection and other parts of the code. Also a lot of focus for memory optimization.
+
+
+# Monday 22/04-2024
+_Meeting time: 10:00- 16:00 _\
+We merged a lot of code into main from the previous week.\ 
+Work-on KDTree and Chunks was also in focus, where we fixed alot of problems with writeing to chunks and improved the KDTree to be used later.
+
+# Tuesday 23/04-2024
+_Meeting time: 10:00- 16:00 _\
+Start to work on 3D KDTrees, where the their dimension is for a hierarchy system for what to draw and when. \
+Start to workon how to read from chunks.\
+Achived functional address searching.
+
+# Thursday 25/04-2024
+_Meeting time: 10:00- 16:00 _\
+Made the complete switch to linked-list based `TagWay`'s.\
+Memory improvements and a new feature for a zoom-bar has been made. 
+
+# Monday 28/04-2024
+_Meeting time: 10:00- 16:00 _\
+Working to improve the searching for an address and more!\
+We also try to use a new tree data structure for searching, the structure is `Trie`.
 
