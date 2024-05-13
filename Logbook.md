@@ -109,8 +109,36 @@ _Meeting time: 10:00- 16:00 _\
 Made the complete switch to linked-list based `TagWay`'s.\
 Memory improvements and a new feature for a zoom-bar has been made. 
 
-# Monday 28/04-2024
+# Monday 29/04-2024
 _Meeting time: 10:00- 16:00 _\
 Working to improve the searching for an address and more!\
 We also try to use a new tree data structure for searching, the structure is `Trie`.
 
+# Tuesday 30/04-2024
+_Meeting time: 10:00- 19:00 _\
+Trie is now fully functional, and allows us to search for a given adddress, where the program will autocomplete throughout.
+Additional development has been made on pathfind, which now has had a working instance. 
+
+# Wednesday 01/05-2024
+_Meeting time: 10:00- 22:00 _\
+New color palette, inspired by OpenStreetMap's color theme, and added more ui for searching and pathfinding.
+
+# Thursday 02/05-2024
+_Meeting time: 10:00- 18:00 _\
+Functional incorporation with a*.
+
+# Friday 03/05-2024
+_Meeting time: 10:00- 23:00 _\
+Tests added, refactoring directory.
+
+# Saturday 04/05-2024
+_Meeting time: 10:00- 19:00 _\
+Most branches merged into main.
+
+# Sunday 05/05-2024
+_Meeting time: 10:00- 20:00 _\
+Documentation, tests, css style.
+
+# Monday 06/05-2024
+_Meeting time: 12:00- 01:30 _\
+Final changes, testing, functional zipping.
